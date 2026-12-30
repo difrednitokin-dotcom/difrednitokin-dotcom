@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Tin Niko — Pro Cycling Developer Mod" width="100%" />
+  <img src="./assets/banner-studio.jpg" alt="Tin Niko Ξ NITOKIN" width="100%" />
 </p>
 
 <h1 align="center">Hi there, I'm Tin Niko Ξ NITOKIN 👋</h1>
