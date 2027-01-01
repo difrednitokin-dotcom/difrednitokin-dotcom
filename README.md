@@ -34,7 +34,7 @@
 
 ## 👤 About Me
 
-- 🚴 **Self-taught independent developer from Astana, Kazakhstan**, building tools, mods, localizations, Android apps, and game port hubs under **NITOKIN / SST Ξ NITOKIN**.
+- 🚴 **Self-taught independent developer from Kazakhstan**, building tools, mods, localizations, Android apps, and game port hubs under **NITOKIN / SST Ξ NITOKIN**.
 - 🛠️ I've been building projects since before AI tools became mainstream. I'm not a corporate programmer — I use AI as a development partner to move faster and solve complex low-level problems, while testing everything myself on Windows, Android, and live in-game.
 - 🌍 English isn't my native language (I speak Russian), so I sometimes translate my messages with AI — don't worry, I'm a real person, not part of the Dead Internet Theory. At least not yet 😄
 - 💬 Always open to ideas, bug reports, feature requests, and honest criticism from the community (`r/procyclingmanager`, **PCM USSR**, Telegram, and GitHub). Both support and criticism help make these projects better.
