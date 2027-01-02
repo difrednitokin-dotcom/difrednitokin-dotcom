@@ -63,7 +63,7 @@
 
 ---
 
-### ⚡ [PCM 26 Trainer & Career Editor](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-trainer)
+### ⚡ [PCM 26 Trainer](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-trainer)
 > Real-time 3D race controls, Pro Cyclist condition editor, Follow Wheel unlock, and Smart AI breakaway paceline fix.
 
 <p>
